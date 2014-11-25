@@ -51,7 +51,7 @@ The plugin supports the following formats through Aspose Java APIs:
 ![aspose barcode for java Aspose for Maven   Aspose Cloud Maven Repository](http://www.aspose.com/App_Themes/V2/images/productLogos/Java/aspose_barcode-for-java.jpg "Aspose for Maven   Aspose Cloud Maven Repository")**Aspose.BarCode for Java**
 ![aspose Tasks for Java web Aspose for Maven   Aspose Cloud Maven Repository](http://www.aspose.com/App_Themes/V2/images/productLogos/Java/aspose-Tasks-for-Java-web.png "Aspose for Maven   Aspose Cloud Maven Repository")**Aspose.Tasks for Java**
 ![aspose email for java Aspose for Maven   Aspose Cloud Maven Repository](http://www.aspose.com/App_Themes/V2/images/productLogos/Java/aspose_email-for-java.jpg "Aspose for Maven   Aspose Cloud Maven Repository")**Aspose.Email for Java**
-![aspose diagram for java Aspose for Maven   Aspose Cloud Maven Repository](http://www.aspose.com/App_Themes/V2/images/productLogos/Java/aspose_diagram-for-java.jpg "Aspose for Maven   Aspose Cloud Maven Repository")A**spose.Diagram for Java**
+![aspose diagram for java Aspose for Maven   Aspose Cloud Maven Repository](http://www.aspose.com/App_Themes/V2/images/productLogos/Java/aspose_diagram-for-java.jpg "Aspose for Maven   Aspose Cloud Maven Repository")**Aspose.Diagram for Java**
 ![aspose ocr for java Aspose for Maven   Aspose Cloud Maven Repository](http://www.aspose.com/App_Themes/V2/images/productLogos/Java/aspose_ocr-for-java.jpg "Aspose for Maven   Aspose Cloud Maven Repository")**Aspose.OCR for Java**
 ![aspose imaging for java Aspose for Maven   Aspose Cloud Maven Repository](http://www.aspose.com/App_Themes/V2/images/productLogos/Java/aspose_imaging-for-java.jpg "Aspose for Maven   Aspose Cloud Maven Repository")**Aspose.Imaging for Java**
 
