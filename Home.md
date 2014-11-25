@@ -10,7 +10,7 @@ This is another JetBrains Plugin released by [Aspose pty ltd](http://www.aspose.
 
 ## How to use Aspose Maven Project Wizard on JetBrains ...
 
-[Continue reading →](https://bitbucket.org/asposemarketplace/aspose-maven-for-jetbrains/wiki/AsposeMavenProjectWizard)
+[Continue reading →](https://github.com/asposemarketplace/Aspose_Maven_for_JetBrains/wiki/AsposeMavenProjectWizard)
 
 ## How to configure Aspose Cloud Maven Repository in your existing maven projects and work with Aspose APIs ...
 
