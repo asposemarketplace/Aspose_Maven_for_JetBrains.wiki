@@ -72,6 +72,8 @@ Below simple steps will smoothly lead to successful configuration of Aspose Mave
 
 *   [Aspose Java for JetBrains](http://goo.gl/1DzKBe "Aspose project Wizard for JetBrains")
 
+*   [Aspose Maven for JetBrains](http://goo.gl/hQgJps "Aspose Maven Project Wizard for JetBrains")
+
 *   [Aspose Java Components](http://www.aspose.com/java/total-component.aspx)
 
 *   [Download Aspose Maven for JetBrains for Manual Installation](https://plugins.jetbrains.com/plugin/7612?pr=idea_ce)
