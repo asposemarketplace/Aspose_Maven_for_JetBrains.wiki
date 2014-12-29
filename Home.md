@@ -16,8 +16,24 @@ This is another JetBrains Plugin released by [Aspose pty ltd](http://www.aspose.
 
 [Continue reading →](https://asposemavenjetbrains.codeplex.com/wikipage?title=existingmaven "existingmaven")
 
-## _**Latest Release - Ver 1.0**_
-
+## _**Latest Release - Ver 1.1**_
+<h2><b>Aspose Maven for JetBrains - v1.1</h2></br></br>
+<h3>What's New!</b></h3>
+</br>
+BugFixes:
+</br></br>
+-Not resolving the correct classifier (i.e jdk4, jdk6, jdk7 and jdk8). Fixed
+</br>
+-Not correctly resolving the latest version for Aspose Java API Maven Dependencies. Fixed
+</br>
+-Created Aspose Maven based project by Plugin Binary is declarative/not integrated with IDE (through Source Codes its ok). Fixed
+</br><br>
+Improvements:
+</br>
+-Now the Plugin is also supporting the latest IntelliJ IDEA CE 14.0.2
+</br>
+<b>This Plugin now is Tested with IntelliJ IDEA 13.0.2,13.1.2 and 14.0.2 CE versions.</b>
+#### _**Release v1.0**
 #### _**What's New**_
 
 The plugin supports the following formats through Aspose Java APIs:
