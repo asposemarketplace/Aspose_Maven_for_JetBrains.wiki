@@ -32,7 +32,7 @@ This is another JetBrains Plugin released by [Aspose pty ltd](http://www.aspose.
 
 **This Plugin now is Tested with IntelliJ IDEA 13.0.2,13.1.2 and 14.0.2 CE versions.**
 #### _**Release v1.0**_
-#### _**What's New**_
+#### **What's New**
 
 The plugin supports the following formats through Aspose Java APIs:
 
