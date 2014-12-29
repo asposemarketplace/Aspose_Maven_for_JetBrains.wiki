@@ -30,7 +30,7 @@ This is another JetBrains Plugin released by [Aspose pty ltd](http://www.aspose.
 #### Improvements:
 -Now the Plugin is also supporting the latest IntelliJ IDEA CE 14.0.2
 
-**This Plugin now is Tested with IntelliJ IDEA 13.0.2,13.1.2 and 14.0.2 CE versions.**
+-This Plugin is now Tested with IntelliJ IDEA 13.0.2,13.1.2 and 14.0.2 CE versions.
 #### _**Release v1.0**_
 #### **What's New**
 
