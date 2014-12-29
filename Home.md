@@ -18,15 +18,18 @@ This is another JetBrains Plugin released by [Aspose pty ltd](http://www.aspose.
 
 ## _**Latest Release - Ver 1.1**_
 
-### What's New!**
+### What's New!
 
 #### BugFixes:
 -Not resolving the correct classifier (i.e jdk4, jdk6, jdk7 and jdk8). Fixed
+
 -Not correctly resolving the latest version for Aspose Java API Maven Dependencies. Fixed
+
 -Created Aspose Maven based project by Plugin Binary is declarative/not integrated with IDE (through Source Codes its ok). Fixed
 
 #### Improvements:
 -Now the Plugin is also supporting the latest IntelliJ IDEA CE 14.0.2
+
 **This Plugin now is Tested with IntelliJ IDEA 13.0.2,13.1.2 and 14.0.2 CE versions.**
 #### _**Release v1.0**_
 #### _**What's New**_
